@@ -29,7 +29,7 @@ Diseño y desarrollo integral de la solución — desde el análisis de requerim
 **Ingeniería — KPIs del equipo**
 ![Dashboard general](./images/dashboard-general.jpg)
 
-**Dashboard general **
+**Dashboard general**
 ![Ingeniería KPIs](./images/ingenieria-kpis.jpg)
 
 ---
