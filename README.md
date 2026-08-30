@@ -1,4 +1,4 @@
-# Sistema de Gestión Comercial y Experiencia del Cliente
+# Sistema de Gestión Comercial 
 
 Plataforma interna desarrollada para optimizar el seguimiento de operaciones comerciales y la experiencia del cliente, implementada durante mi rol como Coordinadora de Operaciones Comerciales y Experiencia del Cliente.
 
@@ -34,4 +34,4 @@ Diseño y desarrollo integral de la solución — desde el análisis de requerim
 
 ---
 
-> **Nota de confidencialidad:** Por políticas de privacidad de la empresa, no se comparte el enlace público ni el código fuente de este proyecto. Las capturas mostradas fueron editadas para anonimizar nombres, datos de clientes e información interna.
+> **Nota de confidencialidad:** Por privacidad de la empresa, no se comparte el enlace público ni el código fuente de este proyecto. Las capturas mostradas fueron editadas para anonimizar nombres, datos de clientes e información interna.
